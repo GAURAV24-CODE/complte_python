@@ -11,8 +11,7 @@ git commit -m "Update Roadmap g1 text"
 git push origin main
 
 git add Resources/Roadmaps/g4.txt
-git commit -m "Update Roadmap g4 text"
-git push origin main
+git commit 
 
 git add Resources/Roadmaps/g5.md
 git commit -m "Update Roadmap g5 markdown"
