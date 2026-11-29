@@ -11,7 +11,7 @@ By the end of this lesson, you should be able to:
 - Levels include DEBUG, INFO, WARNING, ERROR and CRITICAL.
 - Use logging instead of scattered print statements in applications.
 - Include useful context in log messages.
-- Debug by reproducing the issue, inspecting state and testing a fix.
+- Debug by reprod inspecting state and testing a fix.
 
 ## 3. Key concepts
 ### Concept 1
