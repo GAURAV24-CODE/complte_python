@@ -18,4 +18,4 @@ DAY 06: Strings
     +-- Definitions
     +-- Syntax and examples
     +-- Common mistakessss
-    +-- Interview explanation
+    +-- Interview 
