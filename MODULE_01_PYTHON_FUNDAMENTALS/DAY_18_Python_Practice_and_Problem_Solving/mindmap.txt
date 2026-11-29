@@ -7,7 +7,7 @@ DAY 18: Python Practice
 |   +-- Understand the problem before coding.
 |   +-- Break large problems into small functions.
 |   +-- Test empty, boundary and typical inputs.
-|   +-- Use clear names and avoid unnecessary repetition.
+|   +-- Use clear names and avoid unnecessary repetit.
 |
 +-- PRACTICE
 |   +-- Solve FizzBuzz.
