@@ -12,7 +12,7 @@ g      Python s        Feature        Tools
         |
   +-----+------+-------+--------+
   |     |      |       |        |
- Data   AI     ML   Automation  Webss
+ Data   AI     ML   Automation  Websssss
 Science
         |
     First Program
