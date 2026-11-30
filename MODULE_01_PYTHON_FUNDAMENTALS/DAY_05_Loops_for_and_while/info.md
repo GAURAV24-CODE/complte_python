@@ -3,7 +3,7 @@
 **Module:** Python Fundamenta
 **Learning path:** Complete Python — 50 Days
 
-## 1. Overview
+## 1. Overviewss
 Loops repeat a block of code. Use for to iterate over a sequence and while to repeat while a condition remains true.
 
 ## 2. Learning objectives
