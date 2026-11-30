@@ -13,7 +13,7 @@ By the end of this lesson, you should be able to:
 - Include useful context in log messages.
 - Debug by reprod inspecting state and testing a fix.
 
-## 3. Key concepts
+## 3. Key conceptsss
 ### Concept 1
 Levels include DEBUG, INFO, WARNING, ERROR and CRITICAL.
 ### Concept 2
