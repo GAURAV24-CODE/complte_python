@@ -12,7 +12,7 @@ DAY 18: Python Practice
 +-- PRACTICE
 |   +-- Solve FizzBuzz.
 |   +-- Find the second-largest unique number in a list.
-|   +-- Build a menu-driven calculator.
+|   +-- Build a menu-driven calculator.ss
 |
 +-- REVISION
     +-- Definitions
