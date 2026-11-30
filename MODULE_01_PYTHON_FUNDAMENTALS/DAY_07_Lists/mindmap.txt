@@ -15,7 +15,7 @@ DAY 07: Lists
 |   +-- Calculate the average of a list of m
 |
 +-- REVISION
-    +-- Definitions
+    +-- Defini
     +-- Syntax and examples
     +-- Common mistakes
     +-- Interview explanation
