@@ -10,7 +10,7 @@ A structured Python learning path with fou modules and 50 day-wise less
 
 ## Each day contains
 - `code.ipynb` — Jupyter notebook with explanations, executable examples and exercises.
-- `info.md` — Topic notes, key concepts, practice questions and revision checklist.
+- `info.md` — Topic notesss, key concepts, practice questions and revision checklist.
 - `mindmap.txt` — Plain-text topic map for quick revision.
 
 ## How to use
