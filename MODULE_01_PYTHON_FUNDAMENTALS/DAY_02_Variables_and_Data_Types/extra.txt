@@ -8,7 +8,7 @@ git push origin main
 
 git add Resources/Roadmaps/g1.txt
 git commit -m "Update Roadmap g1 text"
-git push origin main
+git push origin mainss
 
 git add Resources/Roadmaps/g4.txt
 git commit 
