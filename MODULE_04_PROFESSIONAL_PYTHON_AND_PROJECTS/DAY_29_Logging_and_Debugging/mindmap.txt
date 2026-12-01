@@ -6,7 +6,7 @@ DAY 29: Logging and Debugging
 +-- CORE CONCEPTS
 |   +-- Levels include DEBUG, INFO, WARNING, ERROR and CRITICAL.
 |   +-- Use logging instead of scattered print statements in applications.
-|   +-- Include useful context in log messages.
+|   +-- Include useful context in log messagessss.
 |   +-- Debug by reproducing the issue, inspecting state and testing a fix.
 |
 +-- PRACTICE
