@@ -1,4 +1,4 @@
-DAY 05: Loops — for and whiles lops 
+DAY 05: Loops — for and whiles looops
 |
 +-- OVERVieww
 |   +-- Loops repeat a block of code. Use for to iterate over a sequence and while to repeat while a condition remains true.
