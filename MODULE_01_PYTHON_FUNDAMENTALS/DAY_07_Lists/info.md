@@ -4,7 +4,7 @@
 **Learning path:** Complete Python — 50 Days
 
 ## 1. Overview
-Lists are ordered, mutable collections that can contain values of different types. Learn indexing, slicing, methods and iterat
+Lists are ordered, mutable collections that can contain values of different types. Learn indexing, slicing, methods and iterations
 
 ## 2. Learning objectives
 By the end of this lesson, you should be ab
