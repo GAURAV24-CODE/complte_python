@@ -7,7 +7,7 @@ DAY 07: Lists
 |   +-- Create lists with square brackets[].
 |   +-- Lists support indexing and slicing.
 |   +-- append(), extend(), insert(), remove(), pop() and sort() are common methods.
-|   +-- Lists can contain nested lists. bb
+|   +-- Lists can contain nested lists.
 |
 +-- PRACTICE
 |   +-- Find the largest and smallest values in a list.
