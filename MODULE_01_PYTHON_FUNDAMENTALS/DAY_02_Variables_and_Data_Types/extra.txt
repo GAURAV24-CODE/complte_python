@@ -4,7 +4,7 @@ git push origin main
 
 git add Resources/Notes/gk.txt
 git commit -m "Update Notes gk"
-git push origin main
+git
 
 git add Resources/Roadmaps/g1.txt
 git commit -m "Update Roadmap g1 text"
