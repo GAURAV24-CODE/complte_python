@@ -1,7 +1,7 @@
 # Day 06 — Strings
 
 **Module:** Python Fundamenta  
-**Learning path:** Complete Python — 50 Daysssss
+**Learning path:** Complete Python — 50 Days
 
 ## 1. Overview
 Strings are immutable sequences of Unicode characters. Learn indexing, slicing, common methods, formatting and joinin
