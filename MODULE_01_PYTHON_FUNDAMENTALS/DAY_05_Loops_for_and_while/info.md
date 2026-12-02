@@ -4,7 +4,7 @@
 **Learning path:** Complete Python — 50 Daysssss
 
 ## 1. Overviewss
-Loops repeat a block of code. Use for to iterate over a sequence and while to repeat while a condition remains true.
+Loops repeat a block of code. Use for to iterate over a sequence and while to repeat while a condition remains truee
 
 ## 2. Learning objectives
 By the end of this lesson, you should be able to:
