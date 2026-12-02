@@ -6,9 +6,10 @@ g      Python s        Feature        Tools
         |              |              |
     High-Level      Easy to Learn   VS 
     General-Purpose  Open Source    Jupyter
-    Programming      Cross-Platform REPL
+    Programming      Cross-Platform REPLs
         |
-      Uses
+      Usesgit status
+      
         |
   +-----+------+-------+--------+
   |     |      |       |        |
