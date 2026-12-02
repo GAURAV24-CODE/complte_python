@@ -4,7 +4,7 @@
 **Learning path:** Complete Python — 50 Days
 
 ## 1. Overview
-Strings are immutable sequences of Unicode characters. Learn indexing, slicing, common methods, formatting and joinin
+Strings are immutable sequences of Unicode characters. Learn indexing, slicing, common methods, formatting and joining
 
 ## 2. Learning objectives
 By the end of this lesson, you should be able to:
