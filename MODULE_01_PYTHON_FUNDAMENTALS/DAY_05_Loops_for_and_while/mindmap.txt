@@ -6,7 +6,7 @@ DAY 05: Loops — for and whiles looops
 +-- CORE CONCEPTS
 |   +-- for iterates over items in an iterable.
 |   +-- range(start, stop, step) generates integer sequences.
-|   +-- while repeats while its condition is true.
+|   +-- while repeats while its condition is truee.
 |   +-- break exits a loop; continue skips to the next iteration.
 |
 +-- PRACTICE
