@@ -3,7 +3,7 @@ git commit -m "Update Day 10 EDA Cheat Sheet"
 git push origin main
 
 git add Resources/Notes/gk.txt
-git commit -m "Update Notes gk
+git commit -m "Update Notes
 git
 
 git add Resources/Roadmaps/g1.txt
