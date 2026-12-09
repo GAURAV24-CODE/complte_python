@@ -8,7 +8,7 @@ A structured Python learning path with fou modules and 50 day-wise less
 - `MODULE_03_ADVANCED_PYTHON` — Days 24–28
 - `MODULE_04_PROFESSIONAL_PYTHON_AND_PROJECTS` — Days 29–50day
 
-## Each day contains
+## Each day containsSSS
 - `code.ipynb` — Jupyter notebook with explanations, executable examples and exercises.
 - `info.md` — Topic notesss, key concepts, practice questions and  checklist.
 - `mindmap.txt` — Plain-text topic map for quick revision.
