@@ -1,6 +1,6 @@
 # Day 05 — Loops — for  loopsssssss
 
-**Module:** Python Fundamenta
+**Module:** Python FundamentaSSS
 **Learning path:** Complete Python — 50 Daysssss
 
 ## 1. Overviewss
