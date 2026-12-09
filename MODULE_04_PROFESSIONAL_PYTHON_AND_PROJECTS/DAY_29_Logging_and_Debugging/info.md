@@ -6,7 +6,7 @@
 ## 1. Overview
 Logging records events from a program at different severity levels. Debugging helps locate and understand defects systematically.
 
-## 2. Learning objectives
+## 2. Learning objectivesSS
 By the end of this lesson, you should be able to:
 - Levels include DEBUG, INFO, WARNING, ERROR and CRITICAL.
 - Use logging instead of scattered print statements in applications.
