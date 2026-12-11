@@ -7,7 +7,7 @@
 Loops repeat a block of code. Use for to iterate over a sequence and while to repeat while a condition remains truee
 
 ## 2. Learning objectives
-By the end of this lesson, you should be able to:
+By the end of this lesson, you should be able to:]]
 - for iterates over items in an iterable.
 - range(start, stop, step) generates integer sequences.
 - while repeats while its condition is true.
