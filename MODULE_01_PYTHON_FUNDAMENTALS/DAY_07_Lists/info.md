@@ -11,7 +11,7 @@ By the end of this lesson, you should be abLE TO
 - Create lists with square brackets.
 - Lists support indexing and slicing.
 - append(), extend(), insert(), remove(), pop() and sort() are common methods.
-- Lists can contain nested listss.
+- Lists can contain nested listss.[[[[]]]]
 
 ## 3. Key concepts
 ### Concept 1
