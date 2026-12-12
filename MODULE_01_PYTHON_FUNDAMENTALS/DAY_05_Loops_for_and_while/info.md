@@ -43,5 +43,3 @@ Run the examples in `code.ipynb`. Read each example, predict the output, execute
 3. What is one common mistake, limitation or trade-off?
 4. Give a short example from your own code.
 
----
-**Next step:** Complete the exercises, save your work, and revise the mind map.
