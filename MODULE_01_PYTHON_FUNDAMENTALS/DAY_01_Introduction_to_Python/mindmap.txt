@@ -16,7 +16,7 @@ g      Python s        Feature        Tools
  Data   AI     ML   Automation  Webssss
 Science
         |
-    First Programs
+    First ProgramsSS
         |
       print()
         |
