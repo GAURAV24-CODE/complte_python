@@ -7,7 +7,7 @@ DAY 29: Logging and Debugging
 |   +-- Levels include DEBUG, INFO, WARNING, ERROR and CRITICAL.
 |   +-- Use logging instead of scattered print statements in applications.
 |   +-- Include useful context in log messagessss.
-|   +-- Debug by reproducing the issue, inspecting state and testing a fix.
+|   +-- Debug by reproducing the issue, inspecting state and testing a fix.SSS
 |
 +-- PRACTICE
 |   +-- Configure logging to write to 
