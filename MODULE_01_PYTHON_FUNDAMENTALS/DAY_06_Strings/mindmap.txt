@@ -17,4 +17,4 @@ DAY 06: Strings
 +-- REVISION
     +-- Definitions
     +-- Syntax and examples
-    +-- Common
+    +-- Commonsss
