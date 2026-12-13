@@ -3,7 +3,7 @@
 **Module:** Python Fundamenta  
 **Learning path:** Complete Python
 
-## 1. Overview
+## 1. Overviewesss
 Strings are immutable sequences of Unicode characters. Learn indexing, slicing, common methods, formatting and joining
 
 ## 2. Learning objectives
