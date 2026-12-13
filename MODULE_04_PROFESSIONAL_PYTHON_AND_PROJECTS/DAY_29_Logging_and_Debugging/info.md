@@ -10,7 +10,7 @@ Logging records events from a program at different severity levels. Debugging he
 By the end of this lesson, you should be able to:
 - Levels include DEBUG, INFO, WARNING, ERROR and CRITICAL.
 - Use logging instead of scattered print statements in applications.
-- Include useful context in log me
+- Include useful con
 
 ## 3. Key concepts
 ### Concept 1
