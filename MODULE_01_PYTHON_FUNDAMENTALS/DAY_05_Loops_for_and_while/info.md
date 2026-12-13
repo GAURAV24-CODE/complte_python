@@ -40,6 +40,5 @@ Run the examples in `code.ipynb`. Read each example, predict the output, execute
 ## 7. Interview preparation
 1. Explain the main idea of this topic in your own words.
 2. When would you use it in a real application?
-3. What is one common mistake, limitation or trade-off?
-4. Give a short example from your own code.
+3. What is one common mistake, li
 
